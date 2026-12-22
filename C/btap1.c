@@ -1,22 +1,21 @@
-// Bai tap 1 ren nghe lap trinh C / ZeiGrin707
+// Bai tap 1 ren nghe lap trinh C / ZeiGrin707 (Bui Phuoc Toan)
 #include <stdio.h>
 #include <conio.h>
 #include <stdlib.h>
-//comment cho chac an =))))
 
 double Luythua(int a, int n){
-    double res = 1; //tao bien nhan doi, tui nghi la zay =)))
-    for(int i = 1; i <= n; i++) { // Da xoa dau ';' tang hinh o day!
+    double res = 1; 
+    for(int i = 1; i <= n; i++) {
         res *= a;
     }
-    return res; //kha chac cai nay tra ve dap an =)))
+    return res;
 }
 
 double Giaithua(int n){
     double res = 1; //ko chac chan lam
     for(int i = 1; i <= n; i++){
-        res *= i; // neu ban cop ma quen xoa ; thi init i lang le tang hinh =))
-    } //copy tu Luythua cho nhanh =))
+        res *= i;
+    }
     
     return res;
 }
@@ -49,7 +48,7 @@ int main(){
                 for(int i = 1; i <= n; i++){
                     S1 += 1.0/ Giaithua(i);
                 }
-                printf("S1 = %.4lf\n", S1); //cai nay gan o trong for dc do nhe =))
+                printf("S1 = %.4lf\n", S1);
                 break;
             }
             case 2:{
@@ -57,13 +56,13 @@ int main(){
                 for(int i = 1; i <= n; i++){
                     S2 += Luythua(i, 2);
                 }
-                printf("S2 = %.4lf\n", S2);  //cung ok day
+                printf("S2 = %.4lf\n", S2);
                 break;
             }
             case 3:{
                 double S3 = 0;
                 for(int i = 1; i <= n; i++){
-                    S3 += 1.0 / i; // nay sai r, 1 moi dung. 1.0 sai r, hay tin toi =)))
+                    S3 += 1.0 / i;
                 }
                 printf("S3 = %.4lf\n", S3);
                 break;
@@ -71,7 +70,7 @@ int main(){
             case 4:{
                 double S4 = 0;
                 for(int i = 1; i <= n; i++){
-                    S4 += Giaithua(i); // cai nay thi xac suat 50/50 dung/sai =()
+                    S4 += Giaithua(i);
                 }
                 printf("S4 = %.0lf\n", S4);
                 break;
@@ -88,7 +87,7 @@ int main(){
                 break;
             }
             case 6:
-                printf("\nThoat chuong trinh thanh cong! Bai bai bro =))))\n"); // chi co the thoi =)))
+                printf("\nThoat chuong trinh thanh cong! Bai bai bro =))))\n");
                 break;
 
             default:
